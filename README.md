@@ -7,14 +7,24 @@ Functions:
 + 4 - Emergency braking (XYD-3012W)
 ***
 The device is built using an Arduino Nano and a 1602 display.
-
+***
 **Schematic diagram:**
-![Скриншот интерфейса](doc/Schematics.GIF)
+
+<img src="doc/Schematics.GIF" alt="Скриншот" width="800">
+
+***
 
 **Motor turbine MSD-C-2 / MSD-C-3 / 20N704 pinout:**
-![Скриншот интерфейса](doc/20N704_MSD-C-2_MSD-C-2_pinout.jpg)
+
+<img src="doc/20N704_MSD-C-2_MSD-C-2_pinout.jpg" alt="Скриншот" width="600">
+
+***
 
 **Wheel motor XYD-3012W pinout:**
-![Скриншот интерфейса](doc/XYD-3012W_pinout.jpg)
-XYD-3012W_pinout.jpg
+
+<img src="doc/XYD-3012W_pinout.jpg" alt="Скриншот" width="600">
+
+***
+
+
 
