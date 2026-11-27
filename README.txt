@@ -1,4 +1,4 @@
-# Diagnostics for the XYD-3012W wheel motor and the MSD-C-2 / MSD-C-3 / 20N704 turbine motor (from Dreame, Xiaomi, and Mijia robot vacuums) using an Arduino.
+Diagnostics for the XYD-3012W wheel motor and the MSD-C-2 / MSD-C-3 / 20N704 turbine motor (from Dreame, Xiaomi, and Mijia robot vacuums) using an Arduino.
 
 Functions:
 1 Speed ​​adjustment (XYD-3012W/MSD-C-2/MSD-C-3/20N704)
